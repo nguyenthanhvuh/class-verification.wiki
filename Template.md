@@ -10,7 +10,7 @@ The paper attempts to find inputs reaching difficult program locations. Consider
 
 ```c
 int foo(x, y){
-  if (2**x == 64 && y = 123){
+  if (2**x == 64 && y+3 == 123){
      //L
      assert(0);
   } 
@@ -21,7 +21,14 @@ In the above code, the goal is to find whether we can violate the assertion, i.e
 
 Existing works such as fuzzing are not adequate because it is difficult to fuzz the exact values of x and y that allows the program to go to `L`.  
 
-- What is the proposed approach, how does it solve it?  
+
+## The approach
+Here you want to talk about the proposed approach using examples.  Try to reuse examples you have in the Problem section above if possible.  First, give a high level description of the approach. Then use the example to illustrate. For example,  
+
+The paper describes a technique called *symbolic execution* to find inputs reaching difficult locations, e.g., those representing assertion violations. The technique assigns symbolic values to program inputs and "execute" the program using these symbolic inputs.  By using symbolic values, the program execution path is represented by logical constraints over symbolic values.  That is, every path leading to some program location is captured by a **path condition**.  Using a constraint solver such as SAT/SMT solver allows us to compute concrete input values allowing the program to reach the desired program location.
+
+ Using the above example, we assign the symbolic values `A` and `B` for the inputs `x,y`, respective. Then we execute the program using these values and obtain the path condition `2**A == 64 and B+3 == 123`, which can then be solved by an SMT solver to obtain `A==8` and `B==120`, which say that the program will reach location `L` on input `x==8` and `y==120`.
+
 
 
 
