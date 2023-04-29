@@ -1,6 +1,7 @@
 # Papers to read
 
 ## DNN Analysis
+- [Reluplex: An Efficient SMT Solver for Verifying Deep Neural Networks](https://arxiv.org/pdf/1702.01135.pdf) by Katz et al., 2017
 - [Formal Specification for Deep Neural Networks](https://people.eecs.berkeley.edu/~sseshia/pubdir/atva18.pdf) by Seshia et al., 2018
  
 
