@@ -1,20 +1,32 @@
 # Papers to read
 
 ## Verifier
-- alpha-beta-crown: [paper](https://arxiv.org/pdf/2103.06624.pdf) [code](https://github.com/Verified-Intelligence/alpha-beta-CROWN)
-- MN-BaB (ERAN): [paper](https://files.sri.inf.ethz.ch/website/papers/ferrari2022complete.pdf) [code](https://github.com/eth-sri/mn-bab)
-- VeriNet: [paper](https://ecai2020.eu/papers/384_paper.pdf) [code](https://github.com/vas-group-imperial/VeriNet)
-- nnenum: [paper](https://stanleybak.com/papers/bak2020cav.pdf) [code](https://github.com/stanleybak/nnenum)
-- Marabou: [paper](https://aisafety.stanford.edu/marabou/MarabouCAV2019.pdf) [code](https://github.com/NeuralNetworkVerification/Marabou)
+- alpha-beta-CROWN: [Beta-CROWN: Efficient Bound Propagation with Per-neuron Split Constraints for Neural Network Robustness Verification](https://arxiv.org/pdf/2103.06624.pdf) by Wang et al., 2021 
+  - [code](https://github.com/Verified-Intelligence/alpha-beta-CROWN)
+- MN-BaB (ERAN): [Complete Verification via Multi-Neuron Relaxation Guided Branch-and-Bound](https://files.sri.inf.ethz.ch/website/papers/ferrari2022complete.pdf) by Ferrari et al., 2022
+  - [code](https://github.com/eth-sri/mn-bab)
+- VeriNet: [Efficient Neural Network Verification via Adaptive Refinement and Adversarial Search](https://ecai2020.eu/papers/384_paper.pdf) by Henriksen et al., 2020 
+  - [code](https://github.com/vas-group-imperial/VeriNet)
+- nnenum: [Improved Geometric Path Enumeration for Verifying ReLU Neural Networks](https://stanleybak.com/papers/bak2020cav.pdf) by Stanley et al., 2020
+  - [code](https://github.com/stanleybak/nnenum)
+- Marabou: [The Marabou Framework for Verification and Analysis of Deep Neural Networks](https://aisafety.stanford.edu/marabou/MarabouCAV2019.pdf) by Katz et al., 2019
+  - [code](https://github.com/NeuralNetworkVerification/Marabou)
 - Reluplex:  [Reluplex: An Efficient SMT Solver for Verifying Deep Neural Networks](https://arxiv.org/pdf/1702.01135.pdf) by Katz et al., 2017
   - [code](https://github.com/guykatzz/ReluplexCav2017)
-- BaB (Oval): [paper](https://www.jmlr.org/papers/volume21/19-468/19-468.pdf) [code](https://github.com/oval-group/oval-bab)
-- ReluVal: [paper](https://arxiv.org/pdf/1804.10829.pdf) [code](https://github.com/tcwangshiqi-columbia/ReluVal)
-- Neurify: [paper](https://arxiv.org/pdf/1809.08098.pdf) [code](https://github.com/tcwangshiqi-columbia/Neurify)
-- Planet: [paper](https://arxiv.org/pdf/1705.01320.pdf) [code](https://github.com/progirep/planet)
-- MIPVerify: [paper](https://arxiv.org/pdf/1711.07356.pdf) [code](https://github.com/vtjeng/MIPVerify.jl)
-- DeepPoly: [paper](https://ggndpsngh.github.io/files/DeepPoly.pdf) [code](https://github.com/eth-sri/eran)
-- DeepZ: [paper](https://ggndpsngh.github.io/files/DeepZ.pdf) [code](https://github.com/eth-sri/eran)
+- BaB (Oval): [Branch and Bound for Piecewise Linear Neural Network Verification](https://www.jmlr.org/papers/volume21/19-468/19-468.pdf) by Bunel et al., 2020
+  - [code](https://github.com/oval-group/oval-bab)
+- ReluVal: [Formal Security Analysis of Neural Networks using Symbolic Intervals](https://arxiv.org/pdf/1804.10829.pdf) by Wang et al., 2018
+  - [code](https://github.com/tcwangshiqi-columbia/ReluVal)
+- Neurify: [Efficient Formal Safety Analysis of Neural Networks](https://arxiv.org/pdf/1809.08098.pdf) by Wang et al., 2018
+  - [code](https://github.com/tcwangshiqi-columbia/Neurify)
+- Planet: [Formal Verification of Piece-Wise Linear Feed-Forward Neural Networks](https://arxiv.org/pdf/1705.01320.pdf) by Ehlers, 2017
+  - [code](https://github.com/progirep/planet)
+- MIPVerify: [Evaluating Robustness of Neural Networks with Mixed Integer Programming](https://arxiv.org/pdf/1711.07356.pdf) by Tjeng et al., 2019
+  - [code](https://github.com/vtjeng/MIPVerify.jl)
+- DeepPoly: [An Abstract Domain for Certifying Neural Networks](https://ggndpsngh.github.io/files/DeepPoly.pdf) by Singh et al., 2019
+  - [code](https://github.com/eth-sri/eran)
+- DeepZ: [Fast and Effective Robustness Certification](https://ggndpsngh.github.io/files/DeepZ.pdf) by Singh et al., 2018
+  - [code](https://github.com/eth-sri/eran)
 
 
 ## Abstraction
