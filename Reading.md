@@ -53,3 +53,5 @@ Francesco Leofante, et al, 2018
 - [Formal Specification for Deep Neural Networks](https://people.eecs.berkeley.edu/~sseshia/pubdir/atva18.pdf) by Seshia et al., 2018
 - [Taxonomy of Machine Learning Safety: A Survey and Primer](https://arxiv.org/pdf/2106.04823.pdf) by MOHSENI et al., 2022
 
+## Class
+- [Reliable and Trustworthy Artificial Intelligence](https://www.sri.inf.ethz.ch/teaching/rtai22) by [Martin Vechev](https://www.sri.inf.ethz.ch/people/martin), 2022
