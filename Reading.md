@@ -44,6 +44,9 @@
 ](https://arxiv.org/abs/2206.12227) by Meng et al., 2022
 - [AAAI 2022 Tutorial on Neural Network Verification Part II: Algorithms for NN Verification (slides)](https://neural-network-verification.com/assets/slides/algorithms.pdf) by Zhang et al., 2022
 - [Neural Network Verification Tutorial](https://neural-network-verification.com/) by Zhang et al., 2022
+- [Automated Verification of Neural Networks: Advances, Challenges and Perspectives](https://arxiv.org/pdf/1805.09938v1.pdf)  by 
+Francesco Leofante, et al, 2018
+
 
 ## Miscs
 - [Formal Specification for Deep Neural Networks](https://people.eecs.berkeley.edu/~sseshia/pubdir/atva18.pdf) by Seshia et al., 2018
