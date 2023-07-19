@@ -43,6 +43,8 @@
 - [Adversarial Robustness of Deep Neural Networks: A Survey from a Formal Verification Perspective
 ](https://arxiv.org/abs/2206.12227) by Meng et al., 2022
 - [AAAI 2022 Tutorial on Neural Network Verification Part II: Algorithms for NN Verification (slides)](https://neural-network-verification.com/assets/slides/algorithms.pdf) by Zhang et al., 2022
+- [Neural Network Verification Tutorial](https://neural-network-verification.com/) by Zhang et al., 2022
+
 ## Miscs
 - [Formal Specification for Deep Neural Networks](https://people.eecs.berkeley.edu/~sseshia/pubdir/atva18.pdf) by Seshia et al., 2018
 - [Taxonomy of Machine Learning Safety: A Survey and Primer](https://arxiv.org/pdf/2106.04823.pdf) by MOHSENI et al., 2022
