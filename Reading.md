@@ -46,7 +46,8 @@
 - [Neural Network Verification Tutorial](https://neural-network-verification.com/) by Zhang et al., 2022
 - [Automated Verification of Neural Networks: Advances, Challenges and Perspectives](https://arxiv.org/pdf/1805.09938v1.pdf)  by 
 Francesco Leofante, et al, 2018
-
+- [Neural network verification: Where are we and where do we go from here?
+](https://blog.sigplan.org/2021/11/04/neural-network-verification-where-are-we-and-where-do-we-go-from-here/) by  Aws Albarghouthi, 2021
 
 ## Miscs
 - [Formal Specification for Deep Neural Networks](https://people.eecs.berkeley.edu/~sseshia/pubdir/atva18.pdf) by Seshia et al., 2018
