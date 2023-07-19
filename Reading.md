@@ -40,6 +40,8 @@
 - [Algorithms for Verifying Deep Neural Networks](https://arxiv.org/pdf/1903.06758.pdf) by Liu et al., 2020
 - [Introduction to Neural Network Verification](https://arxiv.org/pdf/2109.10317.pdf) by Albarghouthi, 2019
 - [A Survey of Safety and Trustworthiness of Deep Neural Networks: Verification, Testing, Adversarial Attack and Defence, and Interpretability](https://nguyenthanhvuh.github.io/class-verification/files/readings/A_Survey_of_Safety_and_Trustworthiness_of_Deep_Neural_Networks.pdf) by Huang et al., 2020
+- [Adversarial Robustness of Deep Neural Networks: A Survey from a Formal Verification Perspective
+][https://arxiv.org/abs/2206.12227] by Meng et al., 2022
 - [AAAI 2022 Tutorial on Neural Network Verification Part II: Algorithms for NN Verification (slides)](https://neural-network-verification.com/assets/slides/algorithms.pdf) by Zhang et al., 2022
 ## Miscs
 - [Formal Specification for Deep Neural Networks](https://people.eecs.berkeley.edu/~sseshia/pubdir/atva18.pdf) by Seshia et al., 2018
