@@ -56,3 +56,4 @@ Francesco Leofante, et al, 2018
 
 ## Class
 - [Reliable and Trustworthy Artificial Intelligence](https://www.sri.inf.ethz.ch/teaching/rtai22) by [Martin Vechev](https://www.sri.inf.ethz.ch/people/martin), 2022
+- [Safe AI courses at Stanford](https://aisafety.stanford.edu/)
