@@ -46,14 +46,15 @@ INNV book:  [Introduction to Neural Network Verification](https://arxiv.org/pdf/
 - 10/24
 
 - 10/31
-  - Instructor traveling:  either no class or we have guest speaker
+  - **DUE**: PA3
 
 - 11/07
-  - **DUE**: PA3
 
 - 11/14
 - 11/21
 - 11/28
+  - Instructor traveling:  either no class or we have guest speaker
+
 - 12/2 (Saturday, last day of class)
   - **DUE**: Final project due
 
