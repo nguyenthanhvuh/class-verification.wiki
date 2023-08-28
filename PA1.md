@@ -2,16 +2,15 @@
 
 ## Goal
 
-In this assignment, you will implement symbolic execution (SE) on a given deep neural network (DNN). SE is a popular and well known testing approach while DNN is an increasingly important and practical application --- this PA will combine those two.  You can consider DNN as a specific type of programs and thus you can "execute" it.  Symbolic execution would executes the DNN on symbolic inputs and returns symbolic outputs (something similar to pathconditions and local variables that we discuss in class).  In addition, we can represent the symbolic outputs as a logical formula and use a constraint solving such as *Z3* to check for "assertions", i.e., properties about the DNN.  
+In this assignment, you will implement symbolic execution (SE) on a given deep neural network (DNN). SE is a popular and well known software testing approach while DNN is an increasingly important and practical application --- this PA will combine those two.  You can consider DNN as a specific type of programs and thus you can "execute" it.  Symbolic execution would executes the DNN on symbolic inputs and returns symbolic outputs (something similar to pathconditions and local variables that we discuss in class).  In addition, we can represent the symbolic outputs as a logical formula and use a constraint solving such as *Z3* to check for "assertions", i.e., properties about the DNN.  
 
-As with the previous assignment, you can use any language for this assignment, but your program must run on the CSE machine (where I will evaluate your submission). So do not use external libraries or any extra tools etc. You are also strongly encouraged to use Python because Z3 has an easy-to-use API for Python (it also has API for C/C++ but it might be more difficult to use).
-
-For this assignment, you must *work alone*. However, you are allowed to talk to others (e.g., discussing problems, work on the ideas together), but the implementation and submission must be done individually. If you are stuck, you can post your question as a discussion on Canvas or email me.
+You will use Python and the Z3 SMT solver for this assignment and ensure that your program run the CS machine (where I will evaluate your submission). So **do not** use external libraries or any extra tools. If you are stuck, you can post your question as a discussion on Canvas..
 
 ## Complete Example
 
 Consider the following DNN with 2 inputs, 2 hidden layers, and 2 outputs.
-![](./dnn1.png)
+![](https://github.com/nguyenthanhvuh/class-verification/blob/master/docs/files/dnn1.png)
+
 
 
 We can encode this DNN and additional details using Python:
@@ -206,7 +205,7 @@ As usual, you can be as creative as you want, but your SE must not run for too l
 
 ## What to Turn In
 
-You must turn in a _zip file_ containing the following files. Use the following names:
+You must turn in a **zip file** containing the following files. Use the following names:
 
 1. the zip file must be named `pa4-yourlast-firstname.zip`
 2. One single main source file `se.ext`, where `ext` is the extension of the source file of the language of your choice (e.g., `.py`, `.c`). As usual, indicate in the README file on how I can run it.
