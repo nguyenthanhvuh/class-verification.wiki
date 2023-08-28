@@ -6,37 +6,37 @@
 
 - 8/29
   - Cover
-    - Ch1 & Ch2 of INNV book
+    - Ch1 (very short) & Ch2 & Ch3 of INNV book
     - [PA1 release](https://github.com/nguyenthanhvuh/class-verification/wiki/PA1)
   - **DUE**: introduction post on Piazza
 
 - 9/5
 
-  - **DUE**: summaries of Ch3 & Ch4 of INNV book
+  - **DUE**: summaries of Ch4 & Ch5 of INNV book
 
 - 9/12
 
-  - **DUE**: summaries of Ch5 & Ch6 of INNV book
+  - **DUE**: summaries of Ch6 & Ch7 of INNV book
 
 
 - 9/19
   - PA2 release
   - **DUE**: PA1
-  - **DUE**: summaries of Ch7 & Ch8 of INNV book
+  - **DUE**: summaries of Ch8 & Ch9 of INNV book
 
 
 - 9/26
-  - **DUE**: summaries of Ch9 & Ch10 of INNV book
+  - **DUE**: summaries of Ch10 & Ch11 of INNV book
 
 
 - 10/3
 
-  - **DUE**: summaries of Ch11 & Ch12 of INNV book
+  - **DUE**: summaries of Ch12 & Ch13 of INNV book
 
 - 10/10
 
   - PA3 release
-  - **DUE**: summaries of Ch13 and TODO of INNV book
+  - **DUE**: summaries 
   - **DUE**: PA2
 
 - 10/17
