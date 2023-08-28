@@ -1,12 +1,13 @@
+## Quick links
+- INNV book:  [Introduction to Neural Network Verification](https://arxiv.org/pdf/2109.10317.pdf) by Aws Albarghouthi
+- [PA1](https://github.com/nguyenthanhvuh/class-verification/wiki/PA1)
 
-## Upcoming
-
-INNV book:  [Introduction to Neural Network Verification](https://arxiv.org/pdf/2109.10317.pdf) by Aws Albarghouthi
+## Schedule
 
 - 8/29
   - Cover
     - Ch1 & Ch2 of INNV book
-    - PA1 release
+    - [PA1 release](https://github.com/nguyenthanhvuh/class-verification/wiki/PA1)
   - **DUE**: introduction post on Piazza
 
 - 9/5
