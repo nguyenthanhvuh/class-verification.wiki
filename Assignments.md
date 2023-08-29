@@ -5,10 +5,12 @@
 ## Schedule
 
 - 8/29
-  - Cover
-    - Ch1 (very short) & Ch2 & Ch3 of INNV book
-    - [PA1 release](https://github.com/nguyenthanhvuh/class-verification/wiki/PA1)
-    - Youtube video on AI Safety: https://www.youtube.com/watch?v=Ma2rKDu-714
+  - Ch1 (very short) & Ch2 & Ch3 of INNV book
+  - [PA1 release](https://github.com/nguyenthanhvuh/class-verification/wiki/PA1)
+  - Youtube videos 
+    - What is a neural network (17 mins): https://www.youtube.com/watch?v=aircAruvnKk
+    - AI Safety (1 hr): https://www.youtube.com/watch?v=Ma2rKDu-714
+
   - **DUE**: introduction post on Piazza
 
 - 9/5
