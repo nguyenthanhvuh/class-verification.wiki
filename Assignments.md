@@ -68,7 +68,6 @@
 
 ## Past
 
-### 8/22: First day of class
-- Cover
+- 8/22: First day of class
   - Motivation for AI Safety
   - Intro to SAT solving and Z3 solver
