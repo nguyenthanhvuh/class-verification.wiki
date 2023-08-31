@@ -59,3 +59,4 @@ Francesco Leofante, et al, 2018
 - [Safe AI courses at Stanford](https://aisafety.stanford.edu/)
 - [Advanced Topics in Formal Methods](https://web.stanford.edu/class/cs357/) (not specifically about AI safety but many techniques here are adopted by tools developed for AI safety)
 - [MLSafety Course](https://course.mlsafety.org)
+- [CS 521 - Advanced Topics in Programming Systems: Trustworthy AI Systems (Fall 2022)](https://courses.grainger.illinois.edu/cs521/fa2022/lectures.html)
