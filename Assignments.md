@@ -14,7 +14,8 @@
   - **DUE**: introduction post on Piazza
 
 - 9/5
-
+  - Ch4:  AICubed leads
+  - Ch5:  SafetyNetSquad leads
   - **DUE**: summaries of Ch4 & Ch5 of INNV book
 
 - 9/12
