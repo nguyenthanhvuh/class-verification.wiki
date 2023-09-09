@@ -23,7 +23,8 @@
   - **DUE**: summaries of Ch4 & Ch5 of INNV book
 
 - 9/12
-
+  - Ch6: Secure AI Trio
+  - Ch7: Neural Nexus
   - **DUE**: summaries of Ch6 & Ch7 of INNV book
 
 
