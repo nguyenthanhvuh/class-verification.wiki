@@ -3,13 +3,13 @@
 
 ## Goal
 
-In this assignment, you will implement symbolic execution (SE) on a given deep neural network (DNN). SE is a popular and well known software testing approach while DNN is an increasingly important and practical application --- this PA will combine those two.  You can consider DNN as a specific type of programs and thus you can "execute" it.  Symbolic execution would executes the DNN on symbolic inputs and returns symbolic outputs, i.e., a constraint representation as discussed in class.  In addition, we can represent the symbolic outputs as a logical formula and use a constraint solving such as *Z3* to check for "assertions", i.e., properties about the DNN.
+In this assignment, you will implement symbolic execution (SE) on a given fully-connected (deep) neural network (DNN). SE is a popular and well known software testing approach while DNN is an increasingly important and practical application --- this PA will combine those two.  You can consider DNN as a specific type of programs and thus you can "execute" it.  Symbolic execution would executes the DNN on symbolic inputs and returns symbolic outputs, i.e., a constraint representation as discussed in class.  In addition, we can represent the symbolic outputs as a logical formula and use a constraint solving such as *Z3* to check for "assertions", i.e., properties about the DNN.
 
 You will use Python (3.x is preferred) and the Z3 SMT solver for this assignment. **Do not** use external libraries or any extra tools (other than `z3-solver`). If you are stuck, you can post your question as a discussion on Piazza.
 
 ## Complete Example
 
-Consider the following DNN with 2 inputs, 2 hidden layers, and 2 outputs.
+Consider the following fully-connected DNN with 2 inputs, 2 hidden layers, and 2 outputs.
 ![](https://github.com/nguyenthanhvuh/class-verification/blob/master/docs/files/dnn1.png)
 
 
