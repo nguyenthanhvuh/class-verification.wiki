@@ -76,3 +76,16 @@
 - 8/22: First day of class
   - Motivation for AI Safety
   - Intro to SAT solving and Z3 solver
+
+
+## Groups
+1. MSK
+2. AI Cubed
+3. Peach Wave
+4. NeuralNet Navigators
+5. NeuroCop
+6. Secure AI Trio
+7. SafetyNetSquad
+8. VerifAI
+9. Neural Nexus
+10. DMSR
