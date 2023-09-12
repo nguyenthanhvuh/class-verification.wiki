@@ -4,24 +4,6 @@
 
 ## Schedule
 
-- 8/29
-  - Ch1 (very short) & Ch2 & Ch3 of INNV book
-  - [PA1 release](https://github.com/nguyenthanhvuh/class-verification/wiki/PA1)
-  - Youtube videos 
-    - What is a neural network (17 mins): https://www.youtube.com/watch?v=aircAruvnKk
-    - AI Safety (1 hr): https://www.youtube.com/watch?v=Ma2rKDu-714
-
-  - **DUE**: introduction post on Piazza
-
-- 9/5
-  - Ch4:  AICubed leads
-  - Ch5:  SafetyNetSquad leads
-  - Youtube videos
-    - Gradient descent, how neural networks learn (20 mins): https://www.youtube.com/watch?v=IHZwWFHWa-w
-    - What is backpropagation really doing? (12 mins): https://www.youtube.com/watch?v=Ilg3gGewQ5U&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi&index=3
-    - Backpropagation calculus (10 mins):  https://www.youtube.com/watch?v=tIeHLnjs5U8&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi&index=4
-  - **DUE**: summaries of Ch4 & Ch5 of INNV book
-
 - 9/12
   - Ch6: Secure AI Trio
   - Ch7: Neural Nexus
@@ -73,6 +55,23 @@
 ***
 
 ## Past
+- 8/29
+  - Ch1 (very short) & Ch2 & Ch3 of INNV book
+  - [PA1 release](https://github.com/nguyenthanhvuh/class-verification/wiki/PA1)
+  - Youtube videos 
+    - What is a neural network (17 mins): https://www.youtube.com/watch?v=aircAruvnKk
+    - AI Safety (1 hr): https://www.youtube.com/watch?v=Ma2rKDu-714
+
+  - **DUE**: introduction post on Piazza
+
+- 9/5
+  - Ch4:  AICubed leads
+  - Ch5:  SafetyNetSquad leads
+  - Youtube videos
+    - Gradient descent, how neural networks learn (20 mins): https://www.youtube.com/watch?v=IHZwWFHWa-w
+    - What is backpropagation really doing? (12 mins): https://www.youtube.com/watch?v=Ilg3gGewQ5U&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi&index=3
+    - Backpropagation calculus (10 mins):  https://www.youtube.com/watch?v=tIeHLnjs5U8&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi&index=4
+  - **DUE**: summaries of Ch4 & Ch5 of INNV book
 
 - 8/22: First day of class
   - Motivation for AI Safety
