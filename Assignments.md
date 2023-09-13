@@ -4,13 +4,11 @@
 
 ## Schedule
 
-- 9/12
-  - Ch6: Secure AI Trio
-  - Ch7: Neural Nexus
-  - **DUE**: summaries of Ch6 & Ch7 of INNV book
 
 
 - 9/19
+  - Ch8: NeuroCop
+  - Ch9: MSK
   - PA2 release
   - **DUE**: PA1
   - **DUE**: summaries of Ch8 & Ch9 of INNV book
@@ -55,6 +53,14 @@
 ***
 
 ## Past
+
+- 9/12
+  - PA1 practice, questions/answers
+  - Ch6: Secure AI Trio
+  - Ch7: Neural Nexus
+  - **DUE**: summaries of Ch6 & Ch7 of INNV book
+
+
 - 8/29
   - Ch1 (very short) & Ch2 & Ch3 of INNV book
   - [PA1 release](https://github.com/nguyenthanhvuh/class-verification/wiki/PA1)
