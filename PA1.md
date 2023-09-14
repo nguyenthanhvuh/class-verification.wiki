@@ -96,7 +96,7 @@ print(symbolic_states)
         ```python
             print("Prove that if (n0_0 > 0.0 and n0_1 <= 0.0) then o0 > o1")
             g = z3.Implies(z3.And([n0_0 > 0.0, n0_1 <= 0.0]), o0 > o1)
-            print(g)  # Implies(And(i0 - i1 > 0, i0 + i1 <= 0), o0 > o1)
+            print(g)  #  Implies (And(n0_0 > 0, n0_1 <= 0), o0 > o1)
             z3.prove(z3.Implies(symbolic_states, g))  # proved
 
             print("Prove that when (i0 - i1 > 0 and i0 + i1 <= 0), then o0 > o1")
