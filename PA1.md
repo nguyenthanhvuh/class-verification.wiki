@@ -176,6 +176,7 @@ print(symbolic_states)
    Some links for Z3 that you might find useful
       - https://microsoft.github.io/z3guide/programming/Z3%20Python%20-%20Readonly/Introduction  : good intro for beginner.
       - https://z3prover.github.io/api/html/namespacez3py.html  : Z3 API document
+
    However, you don't really need to know much about Z3 except for a few methods used in class and given throughout this PA.  Here's probably all you need to know
 
    ```
@@ -281,9 +282,9 @@ You can be as creative as you want, but your SE must not run for too long and mu
 
 ## What to Turn In
 
-You must turn in a **zip file** containing the following files. Use the following names:
+You must submit a **zip file** containing the following files via Blackboard. Use the following names:
 
-1. the zip file must be named `pa4-yourlast-firstname.zip`
+1. the zip file must be named `pa1-yourgroupname.zip` (1 submission per group)
 1. One single main source file `se.py`. Indicate in the README file on how I can run it.
    1. your file should include at least a `my_symbolic_execution` function and two test functions `test and test2()` as indicated above
 1. a `readme.txt` file (**IMPORTANT**: see the details below, I've made some additional requirement)
@@ -301,10 +302,9 @@ The `readme.txt` file should be a _plain ASCII text file_ (not a Word file, not 
 
 1. **Answer the following questions about your SE**
 
-   1. Briefly describe your SE algorithm (if you use the one from the book or anywhere, briefly summarize)
-   2. What modifications (if any) did you made to make your SE work?
-   3. What do you think the most difficult part of this assignment?  (e.g., programming symblic execution, using Z3, etc)
-   4. What advice do you give other students (e.g., students in this class next year) about this PA?
+   1. Briefly describe your SE algorithm
+   1. What do you think the most difficult part of this assignment?  (e.g., programming symblic execution, using Z3, etc)
+   1. What advice do you give other students (e.g., students in this class next year) about this PA?
 
 ## Grading Rubric
 
