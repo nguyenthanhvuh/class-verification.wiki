@@ -288,7 +288,7 @@ You must submit a **zip file** containing the following files via Blackboard. Us
 1. One single main source file `se.py`. Indicate in the README file on how I can run it.
    1. your file should include at least a `my_symbolic_execution` function and two test functions `test and test2()` as indicated above
 1. a `readme.txt` file (**IMPORTANT**: see the details below, I've made some additional requirement)
-1. 2 screen shots showing how (1) you start your program (e.g., the commands used to compile and run your program) and (2) the end of the run 
+1. 2 screen shots showing how (1) you start your program (e.g., the commands used to compile and run your program) and (2) the end of the run (e.g., of your program on the terminal screen)
 1. Nothing else, do not include any binary files or anything else.
 
 The `readme.txt` file should be a _plain ASCII text file_ (not a Word file, not an RTF file, not an HTML file) consisting of the following:
@@ -303,7 +303,7 @@ The `readme.txt` file should be a _plain ASCII text file_ (not a Word file, not 
 1. **Answer the following questions about your SE**
 
    1. Briefly describe your SE algorithm
-   1. What do you think the most difficult part of this assignment?  (e.g., programming symblic execution, using Z3, etc)
+   1. What do you think the most difficult part of this assignment?  (e.g., programming symbolic execution, using Z3, etc)
    1. What advice do you give other students (e.g., students in this class next year) about this PA?
 
 ## Grading Rubric
