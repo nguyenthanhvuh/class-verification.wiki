@@ -173,36 +173,31 @@ print(symbolic_states)
    ```
 1. Z3 Resources
 
-Some links for Z3 that you might find useful
-  - https://microsoft.github.io/z3guide/programming/Z3%20Python%20-%20Readonly/Introduction  : good intro for beginner.
-  - https://z3prover.github.io/api/html/namespacez3py.html  : Z3 API document
-However, you don't really need to know much about Z3 except for a few methods used in class and given throughout this PA.  Here's probably all you need to know
+   Some links for Z3 that you might find useful
+      - https://microsoft.github.io/z3guide/programming/Z3%20Python%20-%20Readonly/Introduction  : good intro for beginner.
+      - https://z3prover.github.io/api/html/namespacez3py.html  : Z3 API document
+   However, you don't really need to know much about Z3 except for a few methods used in class and given throughout this PA.  Here's probably all you need to know
 
-```
-import z3 
+   ```
+   import z3 
 
+   x = z3.Real("x")
+   y = z3.Real("y")
+   f0 = x == 3.5  # an equality x == 3.5
+   f1= x == y + 3.5  # an equality x = y + 3.5
+   f2 = z3.If(y <= 0, 0, y)   
 
-x = z3.Real("x")
-y = z3.Real("y")
+   f3 = z3.Implies(x <= 3.7, x <= 5)  #x <= 3.7 => x <= 5
+   z3.prove(f3)  #can prove
 
-f1= x == y + 3.5
-f2 = z3.If(y <= 0, 0, y) 
+   f4 = z3.Implies(x<=5, x<=3.7)
+   z3.prove(f4)   # cannot prove
 
-f3 = z3.Implies(x <= 3.7, x <= 5)  #x <= 3.7 => x <= 5
-z3.prove(f3)  #can prove
+   mylist = [x <= 3,   y <= 5]
+   f5 = z3.And(mylist)
+   z3.solve(f5)  #check if f5 is satisfiable,  should be yes 
 
-
-    
-f4 = z3.Implies(x<=5, x<=3.7)
-z3.prove(f4)   # cannot prove
-
-
-mylist = [x <= 3,   y <= 5]
-f5 = z3.And(mylist)
-z3.solve(f5)  #check if f5 is satisfiable,  should be yes
-
-```
-
+   ```
 1. Using `Tensorflow Keras` (or `Pytorch`)
    In my example above, I create a DNN using simple Python lists.  But you can also use `Tensorflow Keras` (or `Pytorch`) to create a DNN.  It might be simpler that way as then you can reuse existing methods from these Python packages.  You will still need to implement symbolic execution, just that instead the input DNN being Pythong lists, they are now Tensorflow or Pytorch.  Also note that if you use `tensorflow` or `pytorch`, then be sure to indicate what packages are needed to run your program in the **README** file, i.e., `pip install ...`.
 
