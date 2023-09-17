@@ -46,7 +46,8 @@ symbolic_states = my_symbolic_execution(dnn)
 "done, obtained symbolic states for DNN with 2 inputs, 4 hidden neurons, and 2 outputs in 0.1s"
 assert z3.is_expr(symbolic_states)  #symbolic_states is a Z3 formula/expression
 
-print(symbolic_states)
+# your symbolic states should look something like this
+print(symbolic_states)   
 # And(n0_0 == If(i0 + -1*i1 <= 0, 0, i0 + -1*i1),
 #     n0_1 == If(i0 + i1 <= 0, 0, i0 + i1),
 #     n1_0 ==
@@ -59,8 +60,8 @@ print(symbolic_states)
 
 1. **Cosntraint Solving**: We can use a constraint solver such as `Z3`` to query various things about this DNN from the obtained symbolic states. Examples include: 
 
-    1. Generating random inputs and obtain outputs
-
+    1. Generating random inputs and obtain outputs.  Note that these are random values (that satisfy the symbolic states), so your results might look different.
+   
         ```python
         z3.solve(symbolic_states)
         [n0_1 = 15/2,
@@ -73,14 +74,14 @@ print(symbolic_states)
             n0_0 = 1/2]
         ```
 
-    2. Simulating a concrete execution
+    2. Simulating a concrete execution. 
 
         ```python
             i0, i1, n0_0, n0_1, o0, o1 = z3.Reals("i0 i1 n0_0 n0_1 o0 o1")
 
             # finding outputs when inputs are fixed [i0 == 1, i1 == -1]
             g = z3.And([i0 == 1.0, i1 == -1.0])
-            z3.solve(z3.And(symbolic_states, g))  # we get o0, o1 = 1, -1
+            z3.solve(z3.And(symbolic_states, g))  # you should get o0, o1 = 1, -1
             [n0_1 = 0,
             o1 = -1,
             o0 = 1,
@@ -109,7 +110,7 @@ print(symbolic_states)
             g = z3.Implies(i0 - i1 > 0.0, o0 > o1)
             print(g)  # Implies(And(i0 - i1 > 0, i0 + i1 <= 0), o0 > o1)
             z3.prove(z3.Implies(symbolic_states, g))
-            # counterexample
+            # counterexample  (you might get different counterexamples)
             # [n0_1 = 15/2,
             # i1 = 7/2,
             # o0 = -1/2,
