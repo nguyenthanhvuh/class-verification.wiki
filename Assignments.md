@@ -5,6 +5,11 @@
 ## Schedule
 
 
+- 9/26
+  - Ch10: Peach Wave
+  - Ch11: VerifAI
+  - **DUE**: summaries of Ch10 & Ch11 of INNV book
+
 
 - 9/19
   - Ch8: NeuroCop
