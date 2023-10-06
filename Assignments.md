@@ -3,13 +3,33 @@
 - [PA1](https://github.com/nguyenthanhvuh/class-verification/wiki/PA1)
 
 ## Schedule
+- 11/28
+ - Online class (instructor traveling) 
 
 
-- 9/26
+- 10/31
+ - 
+ - DUE: PA2
+
+
+- 10/24
+  
+
+- 10/17
+ - Ch12: NeuralNet Navigators   
+ - Reluval paper: 
+ - *DUE*: summaries for Ch12 and Reluval paper
+
+- 10/10
+ - no class, Fall break!
+
+- 10/3
   - Ch10: Peach Wave
   - Ch11: VerifAI
   - **DUE**: summaries of Ch10 & Ch11 of INNV book
 
+- 9/26
+  - no class, instructor illness
 
 - 9/19
   - Ch8: NeuroCop
