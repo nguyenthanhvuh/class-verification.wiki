@@ -18,11 +18,11 @@
   
 
 - 10/17
-  - Ch12: NeuralNet Navigators   
+  - Ch12 and Ch13 (quite short and easy read): NeuralNet Navigators   
   - Reluval paper: DMSR 
     - [Formal Security Analysis of Neural Networks using Symbolic Intervals](https://arxiv.org/pdf/1804.10829.pdf) by Wang et al., 2018
     - @everyone: You can skip Chapter 4 (Proof of Correctness) and Appendix
-  - **DUE**: summaries for Ch12 and Reluval paper
+  - **DUE**: summaries for Ch12, Ch13, and Reluval paper
 
 - 10/10
   - no class, Fall break!
