@@ -1,27 +1,29 @@
 ## Quick links
+
 - INNV book:  [Introduction to Neural Network Verification](https://arxiv.org/pdf/2109.10317.pdf) by Aws Albarghouthi
 - [PA1](https://github.com/nguyenthanhvuh/class-verification/wiki/PA1)
 
 ## Schedule
-- 11/28
- - Online class (instructor traveling) 
 
+- 11/28
+  - Online class (instructor traveling) 
 
 - 10/31
- - 
- - DUE: PA2
+  - 
+  - **DUE**: PA2
 
 
 - 10/24
   
 
 - 10/17
- - Ch12: NeuralNet Navigators   
- - Reluval paper: 
- - *DUE*: summaries for Ch12 and Reluval paper
+  - Ch12: NeuralNet Navigators   
+  - Reluval paper: [Formal Security Analysis of Neural Networks using Symbolic Intervals](https://arxiv.org/pdf/1804.10829.pdf) by Wang et al., 2018
+    - You can skip Chapter 4 (Proof of Correctness) and Appendix
+  - **DUE**: summaries for Ch12 and Reluval paper
 
 - 10/10
- - no class, Fall break!
+  - no class, Fall break!
 
 - 10/3
   - Ch10: Peach Wave
