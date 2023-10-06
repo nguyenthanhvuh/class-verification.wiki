@@ -2,6 +2,7 @@
 
 - INNV book:  [Introduction to Neural Network Verification](https://arxiv.org/pdf/2109.10317.pdf) by Aws Albarghouthi
 - [PA1](https://github.com/nguyenthanhvuh/class-verification/wiki/PA1)
+- [PA2](https://github.com/nguyenthanhvuh/class-verification/wiki/PA2)
 
 ## Schedule
 
@@ -27,8 +28,11 @@
   - no class, Fall break!
 
 - 10/3
+  - Talk about PA2, full release by the weekend. 
   - Ch10: Peach Wave
   - Ch11: VerifAI
+  - Youtube videos
+    - Gradient descent, how neural networks learn: https://www.youtube.com/watch?v=IHZwWFHWa-w&t=1s
   - **DUE**: summaries of Ch10 & Ch11 of INNV book
 
 - 9/26
@@ -37,7 +41,6 @@
 - 9/19
   - Ch8: NeuroCop
   - Ch9: MSK
-  - PA2 release
   - **DUE**: PA1
   - **DUE**: summaries of Ch8 & Ch9 of INNV book
 
