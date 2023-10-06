@@ -60,24 +60,26 @@ We will reuse the following DNN with 2 inputs, 2 hidden layers, and 2 outputs.
     dnn = [hidden_layer0, hidden_layer1, output_layer]
     ```
 
-    In this DNN, the outputs of the neurons in the hidden layers (prefixed with `n`) are applied with the `relu` activation function, but the outputs of the DNN (prefixed with `o`) are not.  These settings are controlled by the `True`, `False` parameters as shown above.  Also, this example does not use `bias`, i.e., bias values are all 0.0's as shown. Note that all of these settings are parameterized and I deliberately use this example to show these how these parameters are used (e.g., `relu` only applies to hidden neurons, but not outputs).
+In this DNN, the outputs of the neurons in the hidden layers (prefixed with `n`) are applied with the `relu` activation function, but the outputs of the DNN (prefixed with `o`) are not.  These settings are controlled by the `True`, `False` parameters as shown above.  Also, this example does not use `bias`, i.e., bias values are all 0.0's as shown. Note that all of these settings are parameterized and I deliberately use this example to show these how these parameters are used (e.g., `relu` only applies to hidden neurons, but not outputs).
 
-1. **Interval (Abstract) Value**: From a  from the list of intervals representing a given **precondition over inputs**, we execute our `dnn` over these input intervals, and obtain a list of output intervals, representing values of the outputs.
+1. **Interval (Abstract) Value**: Now you will implement a function called `my_interval_execution` that takes as inputs the dnn and a precondition over inputs, represented by the list of intervals over inputs. The function then evaluate our `dnn` over these input intervals, and obtain a list of output intervals, representing values of the outputs. More specifically, `my_interval_execution` returns a dictionary that contains input, output, and hidden nodes as keys and intervals as values (e.g., 'i0': [-2,1]'o0':[0, 7] 'n0_0':[-3,4], etc).  With `my_interval_execution`, youcan do various tasks, including: 
 
-```python
-# my_interval_execution is something you implement,
-# it returns a dictionary that contains input, output, and hidden nodes as keys and intervals as values (e.g., 'i0': [-2,1]'o0':[0, 7] 'n0_0':[-3,4], etc)
-states = my_interval_execution(dnn, pre)
-...
-"done, obtained symbolic states for DNN with 2 inputs, 4 hidden neurons, and 2 outputs in 0.1s"
-assert isinstance(states, dict)  
+    1. Simulating a concrete execution
 
-print(states)
-# {'i0': [..,..], 'o0':[..,..] 'n0_0':[..,..]}
-```
+    ```python
+    # example1: simulating a concrete execution
+    # finding outputs when inputs are fixed [i0 == 1, i1 == -1]
+    states = my_interval_execution(dnn, pre={'i0':[1,1], 'i1':[-1,-1]})
+
+    print(states)
+    # {'n0_0': [2.0, 2.0], 'n0_1': [0.0, 0.0], 'n1_0': [2.0, 2.0], 'n1_1': [0.0, 0.0], 'n2_0': [1.0, 1.0], 'n2_1': [-1.0, -1.0], 'n3_0': [1.0, 1.0], 'n3_1': [0.0, 0.0], 'o0': [1.0, 1.0], 'o1': [-1.0, -1.0]}
+
+    # example2
+    states = my_interval_execution(dnn, pre)
+
+    ```
 With these states capturing neurons mapping to interval values, you can do various tasks, including: 
 
-1. Simulating a concrete execution
 
     ```python
         # finding outputs when inputs are fixed [i0 == 1, i1 == -1]
