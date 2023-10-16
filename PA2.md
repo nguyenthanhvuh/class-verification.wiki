@@ -37,6 +37,8 @@ print('time to solve: ', time.time() - st)
 
 ## Part 2:  Abstract Interval Domain
 
+Here we will implement the interval abstraction for DNN.  The technique is based on Chapter 8 of the Intro to DNNV book (https://arxiv.org/pdf/2109.10317.pdf).  
+
 We will reuse the following DNN with 2 inputs, 2 hidden layers, and 2 outputs.
 ![](./files/dnn1.png)
 
