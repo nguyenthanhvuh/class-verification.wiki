@@ -17,6 +17,7 @@
   - [code](https://github.com/oval-group/oval-bab)
 - ReluVal: [Formal Security Analysis of Neural Networks using Symbolic Intervals](https://arxiv.org/pdf/1804.10829.pdf) by Wang et al., 2018
   - [code](https://github.com/tcwangshiqi-columbia/ReluVal)
+  - Youtube: https://www.youtube.com/watch?v=jm_7SKOC-cA
 - Neurify: [Efficient Formal Safety Analysis of Neural Networks](https://arxiv.org/pdf/1809.08098.pdf) by Wang et al., 2018
   - [code](https://github.com/tcwangshiqi-columbia/Neurify)
 - Planet: [Formal Verification of Piece-Wise Linear Feed-Forward Neural Networks](https://arxiv.org/pdf/1705.01320.pdf) by Ehlers, 2017
