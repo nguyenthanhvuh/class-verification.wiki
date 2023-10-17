@@ -13,6 +13,7 @@
   - [code](https://github.com/NeuralNetworkVerification/Marabou)
 - Reluplex:  [Reluplex: An Efficient SMT Solver for Verifying Deep Neural Networks](https://arxiv.org/pdf/1702.01135.pdf) by Katz et al., 2017
   - [code](https://github.com/guykatzz/ReluplexCav2017)
+  - Youtube: https://www.youtube.com/watch?v=KiKS_zaPb64
 - BaB (Oval): [Branch and Bound for Piecewise Linear Neural Network Verification](https://www.jmlr.org/papers/volume21/19-468/19-468.pdf) by Bunel et al., 2020
   - [code](https://github.com/oval-group/oval-bab)
 - ReluVal: [Formal Security Analysis of Neural Networks using Symbolic Intervals](https://arxiv.org/pdf/1804.10829.pdf) by Wang et al., 2018
