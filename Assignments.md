@@ -4,6 +4,8 @@
 - [PA1](https://github.com/nguyenthanhvuh/class-verification/wiki/PA1)
 - [PA2](https://github.com/nguyenthanhvuh/class-verification/wiki/PA2)
 
+- When reading research papers, you can skip sections on proofs and Appendices
+
 ## Schedule
 
 - 11/28
@@ -15,7 +17,10 @@
 
 
 - 10/24
-  
+  - Deepoly paper: 
+    - https://ggndpsngh.github.io/files/DeepPoly.pdf
+  - Neurify paper:
+    - https://arxiv.org/pdf/1809.08098.pdf
 
 - 10/17
   - Ch12 and Ch13 (quite short and easy read): NeuralNet Navigators   

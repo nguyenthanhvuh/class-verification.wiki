@@ -37,9 +37,9 @@ print('time to solve: ', time.time() - st)
 
 ## Part 2:  Abstract Interval Domain
 
-Here we will implement the interval abstraction for DNN.  The technique is based on Chapter 8 of the Intro to DNNV book (https://arxiv.org/pdf/2109.10317.pdf).  
+Here you will implement the interval abstraction for DNN.  The technique is based on Chapter 8 of the Intro to DNNV book (https://arxiv.org/pdf/2109.10317.pdf).  
 
-We will reuse the following DNN with 2 inputs, 2 hidden layers, and 2 outputs.
+You can reuse the following DNN with 2 inputs, 2 hidden layers, and 2 outputs.
 ![](./files/dnn1.png)
 
 
@@ -65,7 +65,7 @@ We will reuse the following DNN with 2 inputs, 2 hidden layers, and 2 outputs.
 
     In this DNN, the outputs of the neurons in the hidden layers (prefixed with `n`) are applied with the `relu` activation function, but the outputs of the DNN (prefixed with `o`) are not.  These settings are controlled by the `True`, `False` parameters as shown above.  Also, this example does not use `bias`, i.e., bias values are all 0.0's as shown. Note that all of these settings are parameterized and I deliberately use this example to show these how these parameters are used (e.g., `relu` only applies to hidden neurons, but not outputs).
 
-1. **Interval (Abstract) Value**: Now you will implement a function called `my_interval_execution` that takes as inputs the dnn and a precondition over inputs, represented by the list of intervals over inputs. The function then evaluate our `dnn` over these input intervals, and obtain a list of output intervals, representing values of the outputs. More specifically, `my_interval_execution` returns a dictionary that contains input, output, and hidden nodes as keys and intervals as values (e.g., 'i0': [-2,1]'o0':[0, 7] 'n0_0':[-3,4], etc).  With `my_interval_execution`, you can do various tasks, including: 
+1. **Interval (Abstract) Value**: Now you will implement a function called `my_interval_execution` that takes as inputs the dnn and a precondition over inputs, represented by the list of intervals over inputs. The function then evaluate our `dnn` over these input intervals, and obtain a list of output intervals, representing values of the outputs. More specifically, `my_interval_execution` returns a dictionary that contains input, output, and hidden nodes as keys and intervals as values (e.g., `'i0': [-2,1], 'o0':[0, 7],  'n0_0':[-3,4]`, etc).  With `my_interval_execution`, you can do various tasks, including: 
 
     1. Simulating a concrete execution
         ```python
@@ -122,13 +122,15 @@ Your program must have the following  (all of these are given in the concrete ex
     - output the state results as dictionary
     - simulate concrete execution
     - simulate execution with precondition
+    - checking assertions
 1. another testing function `test2()` where you create another DNN:
     - The DNN will have 
         - the same number of 2 inputs and 2 outputs, but 3 hidden layers where each layer  has 4  neurons, i.e., a 2x4x4x4x2 DNN.
         - non-0.0 bias values.
-    - then on this DNN, do every single tasks you did in `test1()`.  You will need to have 2 assertions that are true and 1 assertion that is false 
+    - then on this DNN, do every single tasks you did in `test1()`. You will need to have 2 assertions that are true and 1 assertion that is false 
+        - **Important**: do NOT reuse the assertions in PA1.  Come up with different ones for this new DNNs.  
     - Initially you might randomly generate weights and bias values, but it is likely that you will need to manually adjust them so that you can prove some correct assertions (randomly generated values probably will not give you a meaningful DNN with any asserted properties).
-1. a plot (in pdf, png, or jpg) showing the scalability of `my_int_execution` on the various DNNS generated in Part 1.
+1. a plot (in pdf, png, or jpg) showing the scalability of `my_int_execution` on the various DNNs generated in Part 1.
 1. In the README, write your observation and conclusion about the scalability of symbolic execution.  You must refer to the plot and describe it to support your conclusion.
 
 
@@ -138,10 +140,11 @@ Your program must have the following  (all of these are given in the concrete ex
 
 You must turn in a **zip file** containing the following files. Use the following names:
 
-1. the zip file must be named `pa5-yourgroupname.zip`
+1. the zip file must be named `pa2-yourgroupname.zip`
 1. One single main source file `se.py`. Indicate in the README file on how I can run it.
-   1. your file should include at least a `my_symbolic_execution` function and two test functions `test1() and test2()` as indicated above
-1. a `readme.txt` file (**IMPORTANT**: see the details below, I've made some additional requirement)
+   1. your file should include at least a `create_random` function and a `my_interval_execution` function and two test functions `test1() and test2()` as indicated above
+   2. you **do not** need to include code to generate plots. You can use any plotting tool you like (e.g., Excel, Google Sheets, etc) to generate the plots.  Just include the plots in your zip file and in your README file.
+1. a `readme.md` file (**IMPORTANT**: note that this is a Markdown file, so that you can include graphics.  See the details below, I've made some additional requirement)
 1. For each part:
     - 2 screen shots showing how (1) you start your program (e.g., the commands used to and run your program) and (2) the end of the run 
 1. Nothing else, do not include any binary files or anything else.
