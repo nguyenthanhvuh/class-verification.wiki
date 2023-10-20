@@ -17,9 +17,9 @@
 
 
 - 10/24
-  - Deepoly paper: 
-    - https://ggndpsngh.github.io/files/DeepPoly.pdf
-  - Neurify paper:
+  - Reluplex paper: Neural Nexus
+    - https://arxiv.org/pdf/1702.01135.pdf
+  - Neurify paper: Secure AI Trio
     - https://arxiv.org/pdf/1809.08098.pdf
 
 - 10/17
@@ -129,5 +129,5 @@
 6. Secure AI Trio: Neurify
 7. SafetyNetSquad: Planet
 8. VerifAI: MIPVerify
-9. Neural Nexus: DeepPoly
+9. Neural Nexus: Reluplex
 10. DMSR: ReluVal
