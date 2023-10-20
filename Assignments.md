@@ -122,7 +122,7 @@
 
 ## Group Project
 1. MSK:  alpha-beta-CROWN
-2. AI Cubed: ERAN
+2. AI Cubed: MN-BaB (ERAN)
 3. Peach Wave: VeriNet
 4. NeuralNet Navigators: nnenum
 5. NeuroCop: BaB (Oval)
