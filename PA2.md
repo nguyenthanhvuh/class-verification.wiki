@@ -149,7 +149,7 @@ You must turn in a **zip file** containing the following files. Use the followin
     - 2 screen shots showing how (1) you start your program (e.g., the commands used to and run your program) and (2) the end of the run 
 1. Nothing else, do not include any binary files or anything else.
 
-The `readme.txt` file should be a _plain ASCII text file_ (not a Word file, not an RTF file, not an HTML file) consisting of the following:
+The `readme.md` file should be a _plain MARKDOWN text file_ (not a Word file, not an RTF file, not an HTML file) consisting of the following:
 
 1. **Complete run** show how you run your program **AND** the its complete outputs, e.g.,
 

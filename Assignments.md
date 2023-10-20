@@ -120,14 +120,14 @@
   - Intro to SAT solving and Z3 solver
 
 
-## Groups
-1. MSK
-2. AI Cubed
-3. Peach Wave
-4. NeuralNet Navigators
-5. NeuroCop
-6. Secure AI Trio
-7. SafetyNetSquad
-8. VerifAI
-9. Neural Nexus
-10. DMSR
+## Group Project
+1. MSK:  alpha-beta-CROWN
+2. AI Cubed: ERAN
+3. Peach Wave: VeriNet
+4. NeuralNet Navigators: nnenum
+5. NeuroCop: BaB (Oval)
+6. Secure AI Trio: Neurify
+7. SafetyNetSquad: Planet
+8. VerifAI: MIPVerify
+9. Neural Nexus: DeepPoly
+10. DMSR: ReluVal
