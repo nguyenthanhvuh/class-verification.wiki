@@ -7,14 +7,34 @@
 - When reading research papers, you can skip sections on proofs and Appendices
 
 ## Schedule
-
+- 12/2 (Saturday, last day of class)
+  - **DUE**: Final project due
 - 11/28
   - Online class (instructor traveling) 
 
-- 10/31
-  - 
-  - **DUE**: PA2
+- 11/21  
+    - NeuralNet Navigators: nnenum
+      - https://stanleybak.com/papers/bak2020cav.pdf
+    - **DUE**: PA3
 
+- 11/14
+    - VerifAI: MIPVerify
+      - https://arxiv.org/pdf/1711.07356.pdf
+    - Peach Wave: VeriNet
+      - https://ecai2020.eu/papers/384_paper.pdf)
+
+- 11/7
+    - NeuroCop: BaB (Oval)
+      - https://www.jmlr.org/papers/volume21/19-468/19-468.pdf
+    - MSK:  alpha-beta-CROWN
+      - https://arxiv.org/pdf/2103.06624.pdf
+    
+- 10/31
+  - SafetyNetSquad: Planet
+    - https://arxiv.org/pdf/1705.01320.pdf
+  - AI Cubed: MN-BaB (ERAN)
+    - https://files.sri.inf.ethz.ch/website/papers/ferrari2022complete.pdf
+  - **DUE**: PA2
 
 - 10/24
   - Reluplex paper: Neural Nexus
@@ -49,47 +69,6 @@
   - **DUE**: PA1
   - **DUE**: summaries of Ch8 & Ch9 of INNV book
 
-
-- 9/26
-  - **DUE**: summaries of Ch10 & Ch11 of INNV book
-
-
-- 10/3
-
-  - **DUE**: summaries of Ch12 & Ch13 of INNV book
-
-- 10/10
-
-  - PA3 release
-  - **DUE**: summaries 
-  - **DUE**: PA2
-
-- 10/17
-  - **DUE**: Final project topic declaration
-  - **DUE**: summaries
-
-
-- 10/24
-
-- 10/31
-  - **DUE**: PA3
-
-- 11/07
-
-- 11/14
-- 11/21
-- 11/28
-  - Instructor traveling:  either no class or we have guest speaker
-
-- 12/2 (Saturday, last day of class)
-  - **DUE**: Final project due
-
-
-
-***
-
-## Past
-
 - 9/12
   - PA1 practice, questions/answers
   - Ch6: Secure AI Trio
@@ -121,13 +100,14 @@
 
 
 ## Group Project
-1. MSK:  alpha-beta-CROWN
-2. AI Cubed: MN-BaB (ERAN)
-3. Peach Wave: VeriNet
-4. NeuralNet Navigators: nnenum
-5. NeuroCop: BaB (Oval)
-6. Secure AI Trio: Neurify
-7. SafetyNetSquad: Planet
-8. VerifAI: MIPVerify
-9. Neural Nexus: Reluplex
-10. DMSR: ReluVal
+
+- NeuralNet Navigators: nnenum
+- VerifAI: MIPVerify
+- Peach Wave: VeriNet
+- NeuroCop: BaB (Oval)
+- MSK:  alpha-beta-CROWN
+- SafetyNetSquad: Planet
+- AI Cubed: MN-BaB (ERAN)
+- Secure AI Trio: Neurify
+- Neural Nexus: Reluplex
+- DMSR: ReluVal

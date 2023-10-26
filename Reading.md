@@ -1,6 +1,7 @@
 # Papers to read
 
 ## Verifier
+
 - alpha-beta-CROWN: [Beta-CROWN: Efficient Bound Propagation with Per-neuron Split Constraints for Neural Network Robustness Verification](https://arxiv.org/pdf/2103.06624.pdf) by Wang et al., 2021 
   - [code](https://github.com/Verified-Intelligence/alpha-beta-CROWN)
 - MN-BaB (ERAN): [Complete Verification via Multi-Neuron Relaxation Guided Branch-and-Bound](https://files.sri.inf.ethz.ch/website/papers/ferrari2022complete.pdf) by Ferrari et al., 2022
@@ -32,6 +33,7 @@
 
 
 ## Abstraction
+
 - Polytope (LiRPA): [paper](https://arxiv.org/pdf/2002.12920.pdf) [code](https://github.com/Verified-Intelligence/auto_LiRPA)
 - Polytope (DeepPoly): [paper](https://ggndpsngh.github.io/files/DeepPoly.pdf) [code](https://github.com/eth-sri/eran)
 - Polytope (Planet): [paper](https://arxiv.org/pdf/1705.01320.pdf) [code](https://github.com/progirep/planet)
@@ -39,6 +41,7 @@
 - Interval: [paper](https://arxiv.org/pdf/1804.10829.pdf) [code](https://github.com/tcwangshiqi-columbia/ReluVal)
 
 ## Surveys/Books
+
 - [Trustworthy Artificial Intelligence: A Review](https://dl.acm.org/doi/10.1145/3491209) by Kaur et al., 2022
 - [Algorithms for Verifying Deep Neural Networks](https://arxiv.org/pdf/1903.06758.pdf) by Liu et al., 2020
 - [Introduction to Neural Network Verification](https://arxiv.org/pdf/2109.10317.pdf) by Albarghouthi, 2019
