@@ -4,9 +4,12 @@
 - [PA1](https://github.com/nguyenthanhvuh/class-verification/wiki/PA1)
 - [PA2](https://github.com/nguyenthanhvuh/class-verification/wiki/PA2)
 
-- When reading research papers, you can skip sections on proofs and Appendices.  If the experimental section has many tables and graphs, you don't need to cover all of them; instead select a few important ones to present. 
 
 ## Schedule
+
+> When reading research papers, you can skip sections on proofs and Appendices.  If the experimental section has many tables and graphs, you don't need to cover all of them; instead select a few important ones to present. 
+
+
 - 12/2 (Saturday, last day of class)
   - **DUE**: Final project due
 - 11/28
