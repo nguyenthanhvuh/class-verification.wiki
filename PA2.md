@@ -72,7 +72,7 @@ You can reuse the following DNN with 2 inputs, 2 hidden layers, and 2 outputs.
             # finding outputs when inputs are fixed [i0 == 1, i1 == -1]
             states = my_interval_execution(dnn, pre={'i0':[1,1], 'i1':[-1,-1]})
             print(states.outputs)
-            # {'n0_0': [2.0, 2.0], 'n0_1': [0.0, 0.0], 'n1_0': [2.0, 2.0], 'n1_1': [0.0, 0.0], 'n2_0': [1.0, 1.0], 'n2_1': [-1.0, -1.0], 'n3_0': [1.0, 1.0], 'n3_1': [0.0, 0.0], 'o0': [1.0, 1.0], 'o1': [-1.0, -1.0]}        
+            # {... 'o0': [1.0, 1.0], 'o1': [-1.0, -1.0]}
         ```
     1. Execute using precondition    
         ```python
