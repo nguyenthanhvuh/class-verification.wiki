@@ -71,21 +71,22 @@ You can reuse the following DNN with 2 inputs, 2 hidden layers, and 2 outputs.
         ```python
             # finding outputs when inputs are fixed [i0 == 1, i1 == -1]
             states = my_interval_execution(dnn, pre={'i0':[1,1], 'i1':[-1,-1]})
-            print(states.outputs)
+            print(states)
             # {... 'o0': [1.0, 1.0], 'o1': [-1.0, -1.0]}
         ```
     1. Execute using precondition    
         ```python
             # executing using precondition 0.1 <= x, y <= 0.0 
-            states = my_interval_execution(dnn, pre={'i0':[0.1, None], 'i1':[None,0.0]})
-            print(states.outputs)
-            ...
+            states = my_interval_execution(dnn, pre={'i0':[0.1, math.inf], 'i1':[-math.inf, 0.0]})
+            print(states)
+            # {..., 'o0': [-inf, inf], 'o1': [-inf, inf]}
         ```
     1. Checking assertions, i.e., verifying/proving properties about the DNN
         ```python
             # checking if 0.1 <= x, y <= 0.0  implies 0 <= o0 <= 0.1
             states = my_interval_execution(dnn, pre={'i0':[0.1, None], 'i1':[None,0.0]})
-            # now we can simply check that the output interval of o0, i.e., states['o0'] is in the interval [0, 0.1]
+            # now we can MANUALLY check that the output interval of o0 is COMPLETELY BETWEEN [0, 0.1].  If the answer is YES, then the property is proved. Otherwise, it is not proved.  
+            # In this example, you cannot prove this because the output of o0 is [-inf, inf], i.e., interval is too imprecise to prove this.
         ```
 1. **Scalability of Interval**:  now reuse the DNNS that you have created in Part1 and run `my_interval_execution` on them.  Plot the results and compare with the results from part 1.  You should see that interval abstraction scales much better than symbolic execution.
 
@@ -115,21 +116,18 @@ Your program must have the following  (all of these are given in the concrete ex
 1. in your resulting formula, you must name 
     - the `nth` input  as `in` (e.g., the first input is `i0`)
     - the `nth` output as `on` (e.g., the second output is `o1`)
-    - the `jth` neuron at the `ith` layer as `ni_j`.  Note that the first layer is the `0th` layer
 1. a testing function `test1()` where you copy and paste pretty much the complete examples given above to demonstrate that your SE works for the given example. In summary, your `test1` will include
     - the specification of the 2x2x2x2 DNN in the Figure
     - run the interval abstraction on the dnn
     - output the state results as dictionary
     - simulate concrete execution
     - simulate execution with precondition
-    - checking assertions
+    - MANUAL CHECKING OF ASSERTIONS AS COMMENTS LIKE ABOVE
 1. another testing function `test2()` where you create another DNN:
     - The DNN will have 
         - the same number of 2 inputs and 2 outputs, but 3 hidden layers where each layer  has 4  neurons, i.e., a 2x4x4x4x2 DNN.
         - non-0.0 bias values.
-    - then on this DNN, do every single tasks you did in `test1()`. You will need to have 2 assertions that are true and 1 assertion that is false 
-        - **Important**: do NOT reuse the assertions in PA1.  Come up with different ones for this new DNNs.  
-    - Initially you might randomly generate weights and bias values, but it is likely that you will need to manually adjust them so that you can prove some correct assertions (randomly generated values probably will not give you a meaningful DNN with any asserted properties).
+    - then on this DNN, do every single tasks you did in `test1()`.
 1. a plot (in pdf, png, or jpg) showing the scalability of `my_int_execution` on the various DNNs generated in Part 1.
 1. In the README, write your observation and conclusion about the scalability of symbolic execution.  You must refer to the plot and describe it to support your conclusion.
 
