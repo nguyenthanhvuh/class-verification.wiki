@@ -76,17 +76,17 @@ You can reuse the following DNN with 2 inputs, 2 hidden layers, and 2 outputs.
         ```
     1. Execute using precondition    
         ```python
-            # executing using precondition 0.1 <= x, y <= 0.0 
-            states = my_interval_execution(dnn, pre={'i0':[0.1, math.inf], 'i1':[-math.inf, 0.0]})
+            # executing using precondition 0.1 <= i0 <= 0.3, -0.7 <= i1 <= 0.0 
+            states = my_interval_execution(dnn, pre={'i0':[0.1, 0.3], 'i1':[-0.7, 0.]})
             print(states)
-            # {..., 'o0': [-inf, inf], 'o1': [-inf, inf]}
+            # {..., 'o0': [0.0, 0.5], 'o1': [-0.5, 0.0]}
         ```
     1. Checking assertions, i.e., verifying/proving properties about the DNN
         ```python
-            # checking if 0.1 <= x, y <= 0.0  implies 0 <= o0 <= 0.1
-            states = my_interval_execution(dnn, pre={'i0':[0.1, None], 'i1':[None,0.0]})
-            # now we can MANUALLY check that the output interval of o0 is COMPLETELY BETWEEN [0, 0.1].  If the answer is YES, then the property is proved. Otherwise, it is not proved.  
-            # In this example, you cannot prove this because the output of o0 is [-inf, inf], i.e., interval is too imprecise to prove this.
+            # MANUAL checking if 0.1 <= i0 <= 0.3, -0.7 <= i1 <= 0.0  implies 0 <= o0 <= 1
+            # check that the output interval of o0 is COMPLETELY BETWEEN [0, 1].  If the answer is YES, then the property is proved. Otherwise, it is not proved.  
+            # If the output is {..., 'o0': [0.0, 0.5], 'o1': [-0.5, 0.0]} (like in this example) then YES, this property 0 <= o0 <= 1 is proved because 0.0, 0.5 is included in [0.1]
+            # If the output is {..., 'o0': [0.0, 1.2], 'o1': [-0.5, 0.0]}, then NO, you cannot say anything about this property 0 <= o0 <= 1 being valid or not.  
         ```
 1. **Scalability of Interval**:  now reuse the DNNS that you have created in Part1 and run `my_interval_execution` on them.  Plot the results and compare with the results from part 1.  You should see that interval abstraction scales much better than symbolic execution.
 
