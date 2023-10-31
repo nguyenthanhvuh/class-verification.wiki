@@ -141,7 +141,8 @@ You must turn in a **zip file** containing the following files. Use the followin
 1. the zip file must be named `pa2-yourgroupname.zip`
 1. One single main source file `se.py`. Indicate in the README file on how I can run it.
    1. your file should include at least a `create_random` function and a `my_interval_execution` function and two test functions `test1() and test2()` as indicated above
-   2. you **do not** need to include code to generate plots. You can use any plotting tool you like (e.g., Excel, Google Sheets, etc) to generate the plots.  Just include the plots in your zip file and in your README file.
+   2. you **do not** need to include code to generate plots. You can use any plotting tool you like (e.g., Excel, Google Sheets, etc) to generate the plots. 
+1. **Include the plots (e.g., as images) in your zip file and in your README file**.
 1. a `readme.md` file (**IMPORTANT**: note that this is a Markdown file, so that you can include graphics.  See the details below, I've made some additional requirement)
 1. For each part:
     - 2 screen shots showing how (1) you start your program (e.g., the commands used to and run your program) and (2) the end of the run 
