@@ -177,5 +177,5 @@ The `readme.md` file should be a _plain MARKDOWN text file_ (not a Word file, no
 - 5 points — for the answers in the README
   - 5 — clear explanations on running the program and thorough answers for the given questions
   - 2 — vague or hard to understand; omits important details
-  - 0 — little to no effort, or submitted an RTF/DOC/PDF file instead of plain TXT
+  - 0 — little to no effort, or submitted an RTF/DOC/PDF file instead of plain MD
 
