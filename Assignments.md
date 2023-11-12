@@ -12,27 +12,28 @@
 
 - 12/2 (Saturday, last day of class)
   - **DUE**: Final project due
+
 - 11/28
   - Online class (instructor traveling) 
 
-- 11/21  
+- 11/21  (Week 12)
     - NeuralNet Navigators: nnenum
       - https://stanleybak.com/papers/bak2020cav.pdf
     - **DUE**: PA3
 
-- 11/14
+- 11/14 (Week 11)
     - VerifAI: MIPVerify
       - https://arxiv.org/pdf/1711.07356.pdf
     - Peach Wave: VeriNet
       - https://ecai2020.eu/papers/384_paper.pdf)
 
-- 11/7
+- 11/7  (Week 10)
     - NeuroCop: BaB (Oval)
       - https://www.jmlr.org/papers/volume21/19-468/19-468.pdf
     - MSK:  alpha-beta-CROWN
       - https://arxiv.org/pdf/2103.06624.pdf
     
-- 10/31
+- 10/31  (Week 9)
   - SafetyNetSquad: Planet
     - https://arxiv.org/pdf/1705.01320.pdf
   - AI Cubed: MN-BaB (ERAN)
