@@ -19,7 +19,6 @@
 - 11/21  (Week 12)
     - NeuralNet Navigators: nnenum
       - https://stanleybak.com/papers/bak2020cav.pdf
-    - **DUE**: PA3
 
 - 11/14 (Week 11)
     - VerifAI: MIPVerify
