@@ -14,8 +14,8 @@ Here you will show that symbolic execution does not scale on large neurons.
 
 1. You will create a function `create_random` that takes as input a list of positive integers representing the sizes of the neurons `[#inputs, #ofnumbers, #ofneurons, ..., #outputs]`, and create a neural network of that size with *random* weights and bias (e.g., between say -5 and 5).
 1. You will run symbolic execution on this network as you did in PA1, get its results, and time the solving process.  
-1. You will do this for various sizes of neurons until you feel that your computer cannot handle it anymore. 
-    - Note: you will reuse these networks to measure and compare execution time using abstraction in Part 2.
+1. You will do this for various sizes of neurons until you feel that your computer cannot handle it anymore (e.g., until it takes about a minute or two). 
+1. You will **save these networks** because you will reuse them to measure and compare execution time using abstraction in Part 2.
 1. Finally, you will plot the results: the `x-axis` will show the size of the neurons (for simplicity, the product of all numbers in the input list) and the `y-axis` shows the time.  
 
 Feel free to be creative in this process (e.g., play around with different sizes/layers), and discuss your findings in the `README` file. Below gives some code example
@@ -65,7 +65,10 @@ You can reuse the following DNN with 2 inputs, 2 hidden layers, and 2 outputs.
 
     In this DNN, the outputs of the neurons in the hidden layers (prefixed with `n`) are applied with the `relu` activation function, but the outputs of the DNN (prefixed with `o`) are not.  These settings are controlled by the `True`, `False` parameters as shown above.  Also, this example does not use `bias`, i.e., bias values are all 0.0's as shown. Note that all of these settings are parameterized and I deliberately use this example to show these how these parameters are used (e.g., `relu` only applies to hidden neurons, but not outputs).
 
-1. **Interval (Abstract) Value**: Now you will implement a function called `my_interval_execution` that takes as inputs the dnn and a precondition over inputs, represented by the list of intervals over inputs. The function then evaluate our `dnn` over these input intervals, and obtain a list of output intervals, representing values of the outputs. More specifically, `my_interval_execution` returns a dictionary that contains input, output, and hidden nodes as keys and intervals as values (e.g., `'i0': [-2,1], 'o0':[0, 7],  'n0_0':[-3,4]`, etc).  With `my_interval_execution`, you can do various tasks, including: 
+1. **Interval (Abstract) Value**: Now you will implement a function called `my_interval_execution` that takes as inputs the dnn and a precondition over inputs, represented by the list of intervals over inputs. 
+The function then evaluate our `dnn` over these input intervals, and obtain a list of output intervals, representing values of the outputs. More specifically, `my_interval_execution` returns a dictionary that contains input, output, and hidden nodes as keys and intervals as values (e.g., `'i0': [-2,1], 'o0':[0, 7],  'n0_0':[-3,4]`, etc).  
+1. Unlike PA1, you can assume that the preconditions will be have **input values bounded**, e.g.,  `0.1 <= x` is not allowed because it has no upperbound but `0.1 <= x <= 1.2` is OK. This also mean that every ReLU and outputs will also be bounded throughout the computation. Note that the post condition still have no restrictions, e.g., you still can have 0.1 <= o1 for post condition , and so if your interval gives you o1 = [0.2, 1.2], then that proves 0.1 <= o1.
+1. With `my_interval_execution` implemented, you can do various tasks, including: 
 
     1. Simulating a concrete execution
         ```python
