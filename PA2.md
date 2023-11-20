@@ -67,24 +67,24 @@ You can reuse the following DNN with 2 inputs, 2 hidden layers, and 2 outputs.
 
 1. **Interval (Abstract) Value**: Now you will implement a function called `my_interval_execution` that takes as inputs the dnn and a precondition over inputs, represented by the list of intervals over inputs. 
 The function then evaluate our `dnn` over these input intervals, and obtain a list of output intervals, representing values of the outputs. More specifically, `my_interval_execution` returns a dictionary that contains input, output, and hidden nodes as keys and intervals as values (e.g., `'i0': [-2,1], 'o0':[0, 7],  'n0_0':[-3,4]`, etc).  
-  1. Unlike PA1, you can assume that the preconditions will be have **input values bounded**, e.g.,  `0.1 <= x` is not allowed because it has no upperbound but `0.1 <= x <= 1.2` is OK. This also mean that every ReLU and outputs will also be bounded throughout the computation. Note that the post condition still have no restrictions, e.g., you still can have 0.1 <= o1 for post condition , and so if your interval gives you o1 = [0.2, 1.2], then that proves 0.1 <= o1.
-  1. With `my_interval_execution` implemented, you can do various tasks, including: 
+   1. Unlike PA1, you can assume that the preconditions will be have **input values bounded**, e.g.,  `0.1 <= x` is not allowed because it has no upperbound but `0.1 <= x <= 1.2` is OK. This also mean that every ReLU and outputs will also be bounded throughout the computation. Note that the post condition still have no restrictions, e.g., you still can have 0.1 <= o1 for post condition , and so if your interval gives you o1 = [0.2, 1.2], then that proves 0.1 <= o1.
+   1. With `my_interval_execution` implemented, you can do various tasks, including: 
 
-    1. Simulating a concrete execution
+      1. Simulating a concrete execution
         ```python
             # finding outputs when inputs are fixed [i0 == 1, i1 == -1]
             states = my_interval_execution(dnn, pre={'i0':[1,1], 'i1':[-1,-1]})
             print(states)
             # {... 'o0': [1.0, 1.0], 'o1': [-1.0, -1.0]}
         ```
-    1. Execute using precondition    
+      1. Execute using precondition    
         ```python
             # executing using precondition 0.1 <= i0 <= 0.3, -0.7 <= i1 <= 0.0 
             states = my_interval_execution(dnn, pre={'i0':[0.1, 0.3], 'i1':[-0.7, 0.]})
             print(states)
             # {..., 'o0': [0.0, 0.5], 'o1': [-0.5, 0.0]}
         ```
-    1. Checking assertions, i.e., verifying/proving properties about the DNN
+      1. Checking assertions, i.e., verifying/proving properties about the DNN
         ```python
             # MANUAL checking if 0.1 <= i0 <= 0.3, -0.7 <= i1 <= 0.0  implies 0 <= o0 <= 1
             # check that the output interval of o0 is COMPLETELY BETWEEN [0, 1].  If the answer is YES, then the property is proved. Otherwise, it is not proved.  
